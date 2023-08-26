@@ -1,1 +1,24 @@
-Welcome to the minecraft-vim-jp-tasks wiki!
+# Vim-JPワールドへようこそ
+
+[@thinca](https://vim-jp.slack.com/team/U03C71D7H) さんの貢献により、マインクラフトのfor Java Editionサーバーが稼働しています。
+
+* ログインにはvim-jp Discordへの参加が必要です。
+* 遊ぶにはマインクラフトJava Editionが必要です。
+* 接続先はVim-JP Slackの#game-minecraftチャンネルのCanvasを参照してください。
+
+## 当Wikiのインデックス
+
+- オンボーディング（参加した直後に読んでおくと良いもの）
+    - ルール
+    - 初期装備の調達方法
+    - ワールドマップの利用方法
+    - 共同設備の利用方法
+        - 共同倉庫
+        - 自動かまど
+        - 醸造所
+    - トロッコの利用方法
+
+- その他の情報
+    - 各施設の紹介
+    - 定常作業の紹介
+    - 重ーいタスクの紹介
